@@ -1,6 +1,6 @@
 # Task 003 — Features registry skeleton
 
-Status: TODO
+Status: DONE
 Depends on: none
 Risk: low
 Estimated size: S

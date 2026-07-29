@@ -33,10 +33,10 @@ none
 <!-- newest last -->
 - 001 — backend-scaffold — all 3 gates PASS, 0 fix loops. See `.thekedar/changes/task-001.md`.
 - 002 — datagen-skeleton — all 3 gates PASS, 0 fix loops. See `.thekedar/changes/task-002.md`.
+- 003 — features-registry-skeleton — 2 gates PASS, 0 fix loops. See `.thekedar/changes/task-003.md`.
 
 ## Up next
 
-- 003 — features-registry-skeleton — `Feature` dataclass + empty `FEATURES`/`RECEIVER_FEATURES` (no deps)
 - 004 — model-script-skeleton — training script loads a CSV, exits cleanly (no deps)
 - 005 — frontend-scaffold — Vite + Tailwind + router + typed `lib/api.ts` (no deps)
 - 006 — make-demo-test-harness — `make demo` target + one trivial passing test (depends on 001, 005)
