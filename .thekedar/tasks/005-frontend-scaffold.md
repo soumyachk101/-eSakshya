@@ -1,6 +1,6 @@
 # Task 005 — Frontend scaffold: Vite + Tailwind + router + typed API wrapper
 
-Status: TODO
+Status: ACTIVE
 Depends on: none
 Risk: low
 Estimated size: M

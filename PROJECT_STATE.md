@@ -26,7 +26,7 @@ Phase 1 — H0-H2 Foundations · tasks planned, ready to start
 
 ## Active task
 
-none
+005 — frontend-scaffold
 
 ## Done
 
