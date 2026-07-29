@@ -1,6 +1,6 @@
 # Task 004 — Training script skeleton
 
-Status: TODO
+Status: DONE
 Depends on: none
 Risk: low
 Estimated size: S
