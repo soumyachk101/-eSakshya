@@ -8,6 +8,8 @@ dependencies = [
     "uvicorn",
     "sqlalchemy>=2.0",
     "pydantic>=2",
+    "numpy",
+    "pandas",
 ]
 
 [project.optional-dependencies]

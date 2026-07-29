@@ -1,6 +1,6 @@
 # Task 002 — Datagen package skeleton: account population only
 
-Status: TODO
+Status: DONE
 Depends on: none
 Risk: low
 Estimated size: S

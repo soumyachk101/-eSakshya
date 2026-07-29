@@ -32,10 +32,10 @@ none
 
 <!-- newest last -->
 - 001 — backend-scaffold — all 3 gates PASS, 0 fix loops. See `.thekedar/changes/task-001.md`.
+- 002 — datagen-skeleton — all 3 gates PASS, 0 fix loops. See `.thekedar/changes/task-002.md`.
 
 ## Up next
 
-- 002 — datagen-skeleton — account population generator only (no deps)
 - 003 — features-registry-skeleton — `Feature` dataclass + empty `FEATURES`/`RECEIVER_FEATURES` (no deps)
 - 004 — model-script-skeleton — training script loads a CSV, exits cleanly (no deps)
 - 005 — frontend-scaffold — Vite + Tailwind + router + typed `lib/api.ts` (no deps)
@@ -75,5 +75,7 @@ it depends on both 001 and 005 to verify the actual gate.
   `general-purpose` with prompts mirroring the specialist agents' protocols read from the
   thekedar plugin's `.claude/agents/*.md` files. Revisit if the plugin's agent registration
   changes.
-- fastapi/uvicorn/pytest/httpx/ruff in `backend/pyproject.toml` have no version floor
-  (fully floating) — dependency-auditor WARNING, low priority for hackathon timeline
+- fastapi/uvicorn/pytest/httpx/ruff/numpy/pandas in `backend/pyproject.toml` have no version
+  floor (fully floating) — dependency-auditor WARNING across tasks 001+002, low priority
+- Mule sub-role split fractions (0.4/0.4/0.2) hardcoded in `datagen/population.py` — migrate to
+  config.py when H2-H6 wires in topologies.py (flagged by task-002 gates)
